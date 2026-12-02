@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 3.3.17
+  version: "3.3.26"
 
 package:
   name: breezy
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/breezy/breezy-${{ version }}.tar.gz
-  sha256: 5d2f45cd22e908b96833a4d424bcffc50593c2630b942ebc590280eb1f83410a
+  sha256: 754b07b62046ddd03925ee8b110155a9a55cca20c10c483583676527966c71e4
 
 build:
-  number: 1
+  number: 0
   skip: win
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
